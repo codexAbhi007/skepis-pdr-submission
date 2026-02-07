@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Learn with SKEPSIS",
+  title: "Project Dev Rush Submission",
   description:
     "Discover tracks tailored to your interests, offering insights into real-world projects and practical skills.",
 };
@@ -36,7 +36,7 @@ export default function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           <Navbar />
           {children}
-          <Toaster richColors position="bottom-right" />
+          <Toaster richColors position="top-right" />
         </ThemeProvider>
       </body>
     </html>

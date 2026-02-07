@@ -34,7 +34,7 @@ export default function AdminPage() {
 
   return (
     <main className="max-w-7xl mx-auto px-8 py-8">
-      <div className="flex items-center gap-3 mb-8">
+      <div className="flex items-center gap-3 mb-8 justify-center">
         <Shield className="h-6 w-6 md:h-7 md:w-7 text-accent" />
         <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold">
           Admin Panel
